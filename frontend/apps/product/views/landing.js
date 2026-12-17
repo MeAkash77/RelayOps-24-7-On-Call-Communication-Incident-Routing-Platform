@@ -483,7 +483,7 @@ export function landing(ctx) {
           { class: "actions" },
           link("Data handling", "/workspace/settings"),
           link("Guided demo", "/demo"),
-          link("GitHub ↗", "https://github.com/Akhilesh-Vangala/relayops", "", {
+          link("GitHub ↗", "https://github.com/MeAkash77/RelayOps-24-7-On-Call-Communication-Incident-Routing-Platform", "", {
             target: "_blank",
             rel: "noreferrer",
           }),
