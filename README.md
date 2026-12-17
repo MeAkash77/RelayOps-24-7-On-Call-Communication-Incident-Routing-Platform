@@ -117,7 +117,7 @@ docs/             architecture, product, operations, evaluation, development
 ## Run locally
 
 ```sh
-git clone https://github.com/Akhilesh-Vangala/relayops.git
+git clone https://github.com/MeAkash77/RelayOps-24-7-On-Call-Communication-Incident-Routing-Platform.git
 cd relayops
 python3.12 -m venv .venv
 .venv/bin/python -m pip install --require-hashes -r backend/requirements/runtime.txt
